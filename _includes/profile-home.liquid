@@ -1,0 +1,32 @@
+<aside>
+  <img src="/assets/img/{{ page.profile.image }}" alt="{{ site.title }}" width="166" height="166">
+  <div>{% if ja %}東北大学 大学院工学研究科<br>准教授{% else %}Associate Professor<br>Tohoku University, Japan{% endif %}</div>
+  <a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}"><i aria-hidden="true">&#xf0e0;</i>{{ site.email | replace: '[at]', ' [at] ' }}</a>
+  <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"><i aria-hidden="true">&#xf19d;</i>Google Scholar</a>
+  <a href="https://www.researchgate.net/profile/{{ site.research_gate_profile }}/"><i aria-hidden="true">&#xf002;</i>ResearchGate</a>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId={{ site.scopus_id }}"><i aria-hidden="true">&#xf02d;</i>Scopus</a>
+  <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}"><i aria-hidden="true">&#xf0b1;</i>LinkedIn</a>
+  <a href="{{ cv }}"><i aria-hidden="true">&#xf1c1;</i>{% if ja %}履歴書{% else %}Curriculum Vitae{% endif %} (PDF)</a>
+</aside>
+<article>
+  {{ content }}
+  <h2>{% if ja %}お知らせ{% else %}News{% endif %}</h2>
+  <ul>
+    {% assign latest = site.news | reverse %}
+    {% for item in latest limit: 3 %}
+      {% assign key = item.path | split: '/' | last | remove: '.md' %}
+      {% assign summary = site.data.profile_news[key][page.lang] | default: site.data.i18n[page.lang].news[key] %}
+      <li>
+        {% if summary %}{{ summary | markdownify | remove: '<p>' | remove: '</p>' }}
+        {% elsif item.inline %}{{ item.content }}
+        {% else %}<a href="{{ item.url }}">{{ item.title }}</a>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  <a href="{{ root }}news/">{% if ja %}お知らせ一覧{% else %}Earlier news{% endif %} →</a>
+  <h2 id="papers">{% if ja %}主要論文{% else %}Selected Publications{% endif %}</h2>
+  {% for key in page.featured %}
+    {% bibliography --group_by none --template profile_paper --query @*[key={{ key }}] %}
+  {% endfor %}
+  <a href="{{ root }}publications/">{% if ja %}論文一覧{% else %}All publications{% endif %} →</a>
+</article>

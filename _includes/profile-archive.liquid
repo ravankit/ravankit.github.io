@@ -1,0 +1,36 @@
+{% assign ja = false %}
+{% if page.lang == 'ja' %}{% assign ja = true %}{% endif %}
+<div class="tools">
+  <a href="#journals">{% if ja %}学術雑誌{% else %}Journals{% endif %}</a>
+  <a href="#conferences">{% if ja %}国際会議{% else %}Conferences{% endif %}</a>
+  <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar ↗</a>
+  {% capture hint %}{% if ja %}論文名・著者名・年で検索{% else %}Search papers, authors, years{% endif %}{% endcapture %}
+  <input type="search" placeholder="{{ hint }}" aria-label="{{ hint }}">
+</div>
+<p id="empty" role="status" hidden>{% if ja %}該当する論文はありません。{% else %}No matching papers.{% endif %}</p>
+<div class="publications">
+
+{%- for section in page.sections %}
+  <section id="{{section.id}}" class="publication-section">
+  <p class="bibtitle">{{section.text}}</p>
+  {%- for y in page.years %}
+
+    {%- comment -%}  Count bibliography in actual section and year {%- endcomment -%}
+    {%- capture citecount -%}
+    {%- bibliography_count -f {{site.scholar.bibliography}} -q {{section.bibquery}}[year={{y}}] -%}
+    {%- endcapture -%}
+
+    {%- comment -%} If exist bibliography in actual section and year, print {%- endcomment -%}
+    {%- if citecount !="0" %}
+
+      <h2 class="year" id="{{ section.id }}-{{ y }}">{{y}}</h2>
+      {% bibliography --group_by none -f {{site.scholar.bibliography}} -q {{section.bibquery}}[year={{y}}] %}
+
+    {%- endif -%}
+
+  {%- endfor %}
+  </section>
+
+{%- endfor %}
+
+</div>

@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: profile
 title: お知らせ
 nav: true
 permalink: /ja/news/

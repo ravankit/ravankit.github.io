@@ -1,0 +1,18 @@
+---
+---
+{% assign archive = '/publications/' %}
+{% if page.lang == 'ja' %}{% assign archive = '/ja/publications/' %}{% endif %}
+<section class="paper">
+  <a href="{{ archive }}#{{ entry.key }}" aria-label="{{ entry.title | escape }}">
+    <img src="/assets/img/publication_preview/{{ entry.preview }}" alt="" loading="lazy">
+  </a>
+  <div>
+    <h3><a href="{{ archive }}#{{ entry.key }}">{{ entry.title }}</a></h3>
+    <small>{{ entry.journal | default: entry.booktitle }}, {{ entry.year }}</small>
+    <div class="actions">
+      {% if entry.doi %}<a href="https://doi.org/{{ entry.doi | remove_first: 'https://doi.org/' }}"><i aria-hidden="true">&#xf0c1;</i>DOI</a>{% endif %}
+      {% if entry.pdf %}<a href="/assets/pdf/{{ entry.pdf }}"><i aria-hidden="true">&#xf1c1;</i>PDF</a>{% endif %}
+      <a href="{{ archive }}#{{ entry.key }}">{% if page.lang == 'ja' %}詳細{% else %}Details{% endif %}</a>
+    </div>
+  </div>
+</section>

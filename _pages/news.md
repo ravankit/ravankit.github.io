@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: profile
 title: News
 nav: true
 permalink: /news/
