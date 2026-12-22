@@ -4,7 +4,7 @@
 {% if page.lang == 'ja' %}{% assign archive = '/ja/publications/' %}{% endif %}
 <section class="paper">
   <a href="{{ archive }}#{{ entry.key }}" aria-label="{{ entry.title | escape }}">
-    <img src="/assets/img/publication_preview/{{ entry.preview }}" alt="" loading="lazy">
+    <img src="/assets/img/selected/{{ entry.key }}.webp" alt="" loading="lazy">
   </a>
   <div>
     <h3><a href="{{ archive }}#{{ entry.key }}">{{ entry.title }}</a></h3>

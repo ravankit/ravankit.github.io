@@ -1,7 +1,8 @@
 <aside>
   <img src="/assets/img/{{ page.profile.image }}" alt="{{ site.title }}" width="166" height="166">
   <div>{% if ja %}東北大学 大学院工学研究科<br>准教授{% else %}Associate Professor<br>Tohoku University, Japan{% endif %}</div>
-  <a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}"><i aria-hidden="true">&#xf0e0;</i>{{ site.email | replace: '[at]', ' [at] ' }}</a>
+  <span class="profile-email"><i aria-hidden="true">&#xf0e0;</i>{{ site.email | replace: '[at]', ' [at] ' }}</span>
+  <small>{% if ja %}送信時は [at] を @ に置き換えてください。{% else %}Replace [at] with @ when emailing.{% endif %}</small>
   <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}"><i aria-hidden="true">&#xf19d;</i>Google Scholar</a>
   <a href="https://www.researchgate.net/profile/{{ site.research_gate_profile }}/"><i aria-hidden="true">&#xf002;</i>ResearchGate</a>
   <a href="https://www.scopus.com/authid/detail.uri?authorId={{ site.scopus_id }}"><i aria-hidden="true">&#xf02d;</i>Scopus</a>
@@ -12,12 +13,12 @@
   <section class="recruitment" aria-labelledby="recruitment-title">
     {% if ja %}
       <h2 id="recruitment-title">修士・博士課程の留学生を募集しています</h2>
-      <p>当研究室では、通常、学生への給与の支給はありません。多くの留学生が文部科学省（MEXT）の国費外国人留学生奨学金（大使館推薦）や中国国家留学基金管理委員会（CSC）の奨学金などを利用しています。</p>
-      <p>奨学金を確保して指導教員を探している方、これまで一貫して成績が優秀で研究経験のある方を優先します。ご希望の方は、履歴書、成績証明書、研究計画書を<a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}">メールでお送りください</a>。</p>
+      <p>東北大学で、人とともに働くロボットの研究に取り組みませんか。優れた学業成績と研究への意欲を持つ修士・博士課程志望者を歓迎します。</p>
+      <p>研究テーマ、IMAC-G、奨学金、応募書類については、<a href="/ja/join/">Join My Lab（学生募集）</a>と<a href="/ja/faq/">FAQ</a>をご覧ください。</p>
     {% else %}
       <h2 id="recruitment-title">Recruiting international master’s and PhD students</h2>
-      <p>Our lab at Tohoku University generally cannot offer student salaries. Many students join us with funding from MEXT (Embassy Recommendation) or the China Scholarship Council (CSC).</p>
-      <p>I give preference to scholarship holders seeking a supervisor and to applicants with consistently strong academic records and prior research experience. If you’re interested, <a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}">email me</a> your CV, academic transcripts, and research plan.</p>
+      <p>Join us at Tohoku University to develop robots that understand their surroundings and work alongside people. I welcome applicants with strong academic records, research curiosity, and relevant experience.</p>
+      <p>Explore our research interests, IMAC-G, scholarship options, and application guidance on <a href="/join/">Join My Lab</a>, and read the <a href="/faq/">FAQ</a> before getting in touch.</p>
     {% endif %}
   </section>
   {{ content }}
