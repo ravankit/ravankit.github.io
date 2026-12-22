@@ -9,6 +9,17 @@
   <a href="{{ cv }}"><i aria-hidden="true">&#xf1c1;</i>{% if ja %}履歴書{% else %}Curriculum Vitae{% endif %} (PDF)</a>
 </aside>
 <article>
+  <section class="recruitment" aria-labelledby="recruitment-title">
+    {% if ja %}
+      <h2 id="recruitment-title">修士・博士課程の留学生を募集しています</h2>
+      <p>当研究室では、通常、学生への給与の支給はありません。多くの留学生が文部科学省（MEXT）の国費外国人留学生奨学金（大使館推薦）や中国国家留学基金管理委員会（CSC）の奨学金などを利用しています。</p>
+      <p>奨学金を確保して指導教員を探している方、これまで一貫して成績が優秀で研究経験のある方を優先します。ご希望の方は、履歴書、成績証明書、研究計画書を<a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}">メールでお送りください</a>。</p>
+    {% else %}
+      <h2 id="recruitment-title">Recruiting international master’s and PhD students</h2>
+      <p>Our lab at Tohoku University generally cannot offer student salaries. Many students join us with funding from MEXT (Embassy Recommendation) or the China Scholarship Council (CSC).</p>
+      <p>I give preference to scholarship holders seeking a supervisor and to applicants with consistently strong academic records and prior research experience. If you’re interested, <a href="mailto:{{ site.email | replace: '[at]', '@' | encode_email }}">email me</a> your CV, academic transcripts, and research plan.</p>
+    {% endif %}
+  </section>
   {{ content }}
   <h2>{% if ja %}お知らせ{% else %}News{% endif %}</h2>
   <ul>

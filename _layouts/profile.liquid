@@ -9,7 +9,7 @@
   {% assign alternate = '/' %}
 {% endif %}
 {% assign route = page.url | remove_first: root %}
-{% assign cv = '/assets/pdf/CV_Ankit-July-1.pdf' | relative_url %}
+{% assign cv = '/assets/pdf/CV_Ankit-July-1.pdf' | relative_url | append: '?v=lab523' %}
 <!doctype html>
 <html lang="{{ page.lang }}">
 <head>
@@ -18,7 +18,7 @@
   <title>{% unless page.ref == 'home' %}{{ page.title }} · {% endunless %}{{ site.title }} | {% if ja %}東北大学{% else %}Tohoku University{% endif %}</title>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="{% if ja %}en{% else %}ja{% endif %}" href="{{ alternate | append: route | absolute_url }}">
-  <link rel="stylesheet" href="/assets/css/profile.css">
+  <link rel="stylesheet" href="/assets/css/profile.css?v=recruitment">
   {% if page.ref == 'publications' %}<script defer src="/assets/js/archive-filter.js"></script>{% endif %}
 </head>
 <body class="{{ page.ref }}">

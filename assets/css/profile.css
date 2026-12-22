@@ -6,7 +6,7 @@
 }
 @font-face {
   font-family: "Noto Sans JP";
-  src: url(/assets/fonts/profile/noto-jp.woff2);
+  src: url(/assets/fonts/profile/noto-jp.woff2?v=recruitment);
   font-weight: 100 900;
   font-display: swap;
   unicode-range: U+3000-30FF, U+3400-9FFF, U+FF01-FF60;
@@ -68,6 +68,10 @@ details[open] summary { margin-bottom: 12px; }
   margin: 24px 0 15px;
 }
 .home h2::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
+.recruitment { color: #a51c29; margin-bottom: 22px; }
+.recruitment h2 { display: block; font-size: 19px; margin: 0 0 8px; color: inherit; }
+.recruitment p { margin-bottom: 8px; font-size: 15px; }
+.recruitment a { color: inherit; text-decoration: underline; font-weight: 600; }
 .home ul { margin: 0 0 10px; padding-left: 22px; }
 .home ul li { margin-bottom: 10px; }
 .home ol { list-style: none; margin: 0; padding: 0; }
