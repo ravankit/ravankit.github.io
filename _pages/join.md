@@ -14,8 +14,10 @@ We welcome international applicants for master’s and PhD study at Tohoku Unive
 - Long-term task planning and motion planning for mobile robots
 - Planning under uncertainty
 - Dual-arm and bimanual manipulation
+- Foundation models for robotics, including vision-language-action models (VLA) and vision-language models (VLM)
+- Virtual reality (VR) and teleoperation
 - Multi-robot systems and coordination
-- Human-aware navigation and assistive robotics
+- Human-aware navigation, human–robot interaction, social robotics, and assistive robotics
 
 Please explain which questions interest you and how your background connects to our [publications](/publications/).
 

@@ -9,7 +9,7 @@ ref: faq
 
 ## What research topics fit the lab?
 
-Active perception, scene recognition, semantic scene understanding, scene graphs, long-term task planning, motion planning for mobile robots, planning under uncertainty, dual-arm manipulation, and multi-robot coordination are all relevant. Human-aware navigation and assistive robotics are also central interests. Your research plan should identify a specific question and connect it to our work.
+Foundation models for robotics, including vision-language-action models (VLA) and vision-language models (VLM), virtual reality (VR), and teleoperation are relevant topics. Active perception, scene recognition, semantic scene understanding, scene graphs, long-term task planning, motion planning for mobile robots, planning under uncertainty, dual-arm manipulation, and multi-robot coordination are all relevant. Human-aware navigation, human–robot interaction, social robotics, and assistive robotics are also central interests. Your research plan should identify a specific question and connect it to our work.
 
 ## Can I suggest my own research topic?
 

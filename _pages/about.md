@@ -16,12 +16,11 @@ featured: [ravankar2023care, "10844355", chikhalikar2024semantic, terayama2024co
 <summary>My path from Hokkaido to Tohoku</summary>
 <p>I received my Ph.D. in Human Mechanical Systems and Design Engineering from Hokkaido University in 2015, following graduate study supported by a MEXT scholarship from 2010 to 2015.</p>
 <ul>
-<li><strong>December 2014–April 2015</strong> — Project Assistant, Open Education Center, Hokkaido University.</li>
+<li><strong>2010–2015</strong> — Master’s and Ph.D., Human Mechanical Systems and Design, Hokkaido University (Autonomous Mobile Robots).</li>
 <li><strong>October 2015–March 2016</strong> — Assistant Professor, Institute for the Advancement of Higher Education, Hokkaido University.</li>
 <li><strong>April 2016–March 2021</strong> — Assistant Professor, Research Faculty of Engineering, Hokkaido University.</li>
-<li><strong>April–May 2021</strong> — Research Associate, Department of Robotics, Tohoku University.</li>
-<li><strong>June 2021–June 2022</strong> — Specially Appointed Lecturer, Tohoku University.</li>
-<li><strong>July 2022–March 2026</strong> — Specially Appointed Associate Professor, Tohoku University.</li>
+<li><strong>June 2021–June 2022</strong> — Specially Appointed Lecturer, Tohoku University (Moonshot R&amp;D Goal 3).</li>
+<li><strong>July 2022–March 2026</strong> — Specially Appointed Associate Professor, Tohoku University (Moonshot R&amp;D Goal 3).</li>
 <li><strong>April 2026–present</strong> — Tenured Associate Professor, Department of Robotics, Tohoku University.</li>
 </ul>
 <p>My research has also covered autonomous driving in snow, vineyard monitoring, search and rescue, and aerial infrastructure inspection. These experiences inform our focus on robots that can operate beyond carefully controlled settings.</p>

@@ -16,12 +16,11 @@ featured: [ravankar2023care, "10844355", chikhalikar2024semantic, terayama2024co
 <summary>北海道大学から東北大学までの経歴</summary>
 <p>2010年から2015年まで文部科学省の国費外国人留学生として研究し、2015年に北海道大学で Human Mechanical Systems and Design Engineering 分野の博士号を取得しました。</p>
 <ul>
-<li><strong>2014年12月–2015年4月</strong> — 北海道大学オープンエデュケーションセンター、プロジェクトアシスタント。</li>
+<li><strong>2010年–2015年</strong> — 北海道大学、Human Mechanical Systems and Design 分野の修士・博士課程（自律移動ロボット）。</li>
 <li><strong>2015年10月–2016年3月</strong> — 北海道大学高等教育推進機構、助教。</li>
 <li><strong>2016年4月–2021年3月</strong> — 北海道大学大学院工学研究院、助教。</li>
-<li><strong>2021年4月–5月</strong> — 東北大学ロボティクス専攻、研究員。</li>
-<li><strong>2021年6月–2022年6月</strong> — 東北大学、特任講師。</li>
-<li><strong>2022年7月–2026年3月</strong> — 東北大学、特任准教授。</li>
+<li><strong>2021年6月–2022年6月</strong> — 東北大学、特任講師（Moonshot R&amp;D Goal 3）。</li>
+<li><strong>2022年7月–2026年3月</strong> — 東北大学、特任准教授（Moonshot R&amp;D Goal 3）。</li>
 <li><strong>2026年4月–現在</strong> — 東北大学ロボティクス専攻、テニュア准教授。</li>
 </ul>
 <p>雪道での自動運転、ブドウ畑のモニタリング、災害時の捜索救助、ドローンによるインフラ点検にも取り組んできました。こうした経験を、整備された実験環境を越えて働くロボットの研究に生かしています。</p>
