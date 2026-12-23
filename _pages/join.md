@@ -29,6 +29,16 @@ Please explain which questions interest you and how your background connects to 
 
 Check the current IMAC-G guidelines for your degree and whether you reside inside or outside Japan. Requirements, screening arrangements, and deadlines can differ. A degree program application and a scholarship application follow their respective selection procedures.
 
+## Applicants currently studying in Japan
+
+Japanese students and international students currently enrolled at national, public, or private universities in Japan should apply through the appropriate Tohoku University graduate entrance examination and admissions process. Please contact me in advance to discuss research fit and prospective supervision, and consult the official [master’s admissions](https://www.eng.tohoku.ac.jp/english/admission/procedure/grad.html) or [doctoral admissions](https://www.eng.tohoku.ac.jp/english/admission/procedure/doctoral.html) guidelines.
+
+For English-taught study through IMAC-G, applicants currently residing in Japan should use the [IMAC-G guidelines for applicants residing in Japan](https://www.imac.mech.tohoku.ac.jp/admission/index.html), including the applicable eligibility and screening requirements. Select the guidance for your intended degree, intake, and residence status.
+
+## Lab visits
+
+Prospective students are welcome to visit the Smart Robots Design Lab. **An appointment is required in advance.** Email **ankit [at] srd.mech.tohoku.ac.jp** with your affiliation, research interests, and preferred dates. Replace **[at]** with **@** when emailing, and wait for confirmation before visiting.
+
 ## Funding and scholarships
 
 Master’s and PhD enrolment in Japan does not automatically include a salary. Our lab generally cannot provide student salaries, and many international students arrive with their own scholarships. Scholarship stipends and salaried research appointments have different arrangements. Preference is given to applicants with scholarships and strong academic and research records.

@@ -66,3 +66,11 @@ I read every email, although I may not be able to respond to each one. If your a
 ## How do I use the email address on this website?
 
 Write to **ankit [at] srd.mech.tohoku.ac.jp**, replacing **[at]** with **@** before sending.
+
+## I am studying at a university in Japan. How should I apply?
+
+Japanese and international students at national, public, or private universities in Japan should follow the applicable graduate entrance-examination and admissions process. Discuss prospective supervision with me in advance and consult the official degree-program guidelines. Applicants residing in Japan who choose IMAC-G should use its Japan-resident guidelines. See [application routes](/join/#applicants-currently-studying-in-japan).
+
+## Can I visit the lab?
+
+Yes, with a prior appointment. Email **ankit [at] srd.mech.tohoku.ac.jp** with your affiliation, interests, and preferred dates, replacing **[at]** with **@**. Please wait for confirmation before visiting.
