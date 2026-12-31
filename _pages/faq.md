@@ -19,6 +19,14 @@ Yes. Explain the problem, why it matters, the methods you would investigate, and
 
 Enrolment does not automatically provide a salary. Our lab generally cannot offer student salaries. Many international students use external scholarships. Any research assistant appointment or other support depends on a separate opportunity and its conditions.
 
+## Can I join the lab for an internship or research exchange?
+
+We currently have no established financial support arrangement for independently arranged internships. If you are enrolled at a partner university of Tohoku University, please consider [JYPE (Junior Year Program in English)](https://www.insc.tohoku.ac.jp/english/exchange/jype/) for undergraduate students or [COLABS (Cooperative Laboratory Study Program)](https://www.insc.tohoku.ac.jp/english/exchange/colabs/) for graduate students. **For JYPE and COLABS, our laboratory places importance on applicants being able to stay for two semesters.**
+
+Consult your home university’s international office about eligibility, nomination, and application procedures, and read Tohoku University’s [exchange program information](https://www.insc.tohoku.ac.jp/english/exchange/). Eligible participants may be considered for scholarships such as JASSO, but financial support is limited and is not guaranteed. Acceptance into a program or our lab does not guarantee funding. COLABS requires prior consent from the prospective academic advisor; follow the official application instructions.
+
+Undergraduate students may also wish to consider the [TESP summer program](https://sites.google.com/tohoku.ac.jp/tesp/summer-program) as another option. Please check the program website for details, including current eligibility, application requirements, costs, and any available scholarships.
+
 ## Which scholarship route do you recommend?
 
 MEXT Embassy Recommendation is highly recommended. Start with your Japanese embassy or consulate and the current official guidelines. The [scholarship section](/join/#funding-and-scholarships) also links to CSC, JASSO, university, and private foundation opportunities.
@@ -65,7 +73,7 @@ I read every email, although I may not be able to respond to each one. If your a
 
 ## How do I use the email address on this website?
 
-Write to **ankit [at] srd.mech.tohoku.ac.jp**, replacing **[at]** with **@** before sending.
+Write to **contact [at] srd.mech.tohoku.ac.jp**, replacing **[at]** with **@** before sending.
 
 ## I am studying at a university in Japan. How should I apply?
 
@@ -73,4 +81,4 @@ Japanese and international students at national, public, or private universities
 
 ## Can I visit the lab?
 
-Yes, with a prior appointment. Email **ankit [at] srd.mech.tohoku.ac.jp** with your affiliation, interests, and preferred dates, replacing **[at]** with **@**. Please wait for confirmation before visiting.
+Yes, with a prior appointment. Email **contact [at] srd.mech.tohoku.ac.jp** with your affiliation, interests, and preferred dates, replacing **[at]** with **@**. Please wait for confirmation before visiting.

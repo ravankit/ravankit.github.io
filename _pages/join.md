@@ -39,7 +39,7 @@ For English-taught study through IMAC-G, applicants currently residing in Japan 
 
 ## Lab visits
 
-Prospective students are welcome to visit the Smart Robots Design Lab. **An appointment is required in advance.** Email **ankit [at] srd.mech.tohoku.ac.jp** with your affiliation, research interests, and preferred dates. Replace **[at]** with **@** when emailing, and wait for confirmation before visiting.
+Prospective students are welcome to visit the Smart Robots Design Lab. **An appointment is required in advance.** Email **contact [at] srd.mech.tohoku.ac.jp** with your affiliation, research interests, and preferred dates. Replace **[at]** with **@** when emailing, and wait for confirmation before visiting.
 
 ## Funding and scholarships
 
@@ -54,7 +54,7 @@ Master’s and PhD enrolment in Japan does not automatically include a salary. O
 
 ## How to contact me
 
-For an ordinary supervision inquiry, email **ankit [at] srd.mech.tohoku.ac.jp** with your intended degree, proposed starting date, research interests, and scholarship status. A helpful subject line is “Prospective master’s/PhD student — your name — research topic”.
+For an ordinary supervision inquiry, email **contact [at] srd.mech.tohoku.ac.jp** with your intended degree, proposed starting date, research interests, and scholarship status. A helpful subject line is “Prospective master’s/PhD student — your name — research topic”.
 
 Replace **[at]** with **@** when sending your email.
 
